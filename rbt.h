@@ -15,6 +15,7 @@ typedef struct node
 }tree_t;
 
 int insert(tree_t **root,data_t item);
-void display(const tree_t *root);
+void_rotate_left(tree_t **root,tree_t *node);
+void rotate_right(tree_t **root,tree_t *node);
 
 #endif
